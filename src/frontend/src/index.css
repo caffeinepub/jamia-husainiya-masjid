@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "PlusJakartaSans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Mosque Green Primary */
+    --background: 0.98 0 0;
+    --foreground: 0.13 0.02 160;
+
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.02 160;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.02 160;
+
+    /* Primary: Deep Mosque Green #0F5B3A */
+    --primary: 0.38 0.12 158;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: Light Green bg */
+    --secondary: 0.95 0.03 145;
+    --secondary-foreground: 0.38 0.12 158;
+
+    --muted: 0.96 0.01 120;
+    --muted-foreground: 0.5 0.02 150;
+
+    /* Gold Accent #C8A24A */
+    --accent: 0.75 0.12 75;
+    --accent-foreground: 0.15 0.02 80;
+
+    --destructive: 0.577 0.245 27;
+    --destructive-foreground: 1 0 0;
+
+    --border: 0.9 0.02 145;
+    --input: 0.92 0.01 145;
+    --ring: 0.38 0.12 158;
+
+    --chart-1: 0.38 0.12 158;
+    --chart-2: 0.75 0.12 75;
+    --chart-3: 0.5 0.1 150;
+    --chart-4: 0.65 0.15 80;
+    --chart-5: 0.45 0.08 160;
+
+    --sidebar: 0.38 0.12 158;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.75 0.12 75;
+    --sidebar-primary-foreground: 0.15 0.02 80;
+    --sidebar-accent: 0.48 0.12 158;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.48 0.1 158;
+    --sidebar-ring: 0.75 0.12 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "PlusJakartaSans", "Arial", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-arabic {
+    font-family: "Scheherazade New", "Arial", "Amiri", sans-serif;
+    direction: rtl;
+    unicode-bidi: bidi-override;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .mosque-gradient {
+    background: linear-gradient(160deg, #0f5b3a 0%, #0b4a30 50%, #083820 100%);
+  }
+
+  .gold-text {
+    color: #c8a24a;
+  }
+
+  .prayer-card-shadow {
+    box-shadow: 0 8px 32px rgba(15, 91, 58, 0.18), 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .bottom-nav-shadow {
+    box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-shadow {
+    box-shadow: 0 2px 12px rgba(15, 91, 58, 0.08), 0 1px 4px rgba(0, 0, 0, 0.05);
+  }
+
+  .mosque-pattern {
+    background-image: url("/assets/generated/mosque-pattern-bg.dim_430x200.png");
+    background-size: cover;
+    background-position: center;
+  }
+}
